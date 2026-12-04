@@ -14,21 +14,6 @@ I enjoy building full-stack applications, AI-powered systems, and automation sol
 **AI & ML:** Machine Learning, Deep Learning, LLMs, RAG, AI Agents, Ollama, YOLOv8  
 **Tools & Platforms:** Git, Docker, Supabase, Prisma, LangSmith, Flutter  
 
-## 🚀 Featured Projects
-
-### Intelligent Warehouse Management System
-An industry-sponsored final-year project focused on warehouse optimisation, inventory management, and AI-powered workflow automation.
-
-- Reduced picker walking distance by 16% across 3,062 real picking waves, with improvements of up to 29% on large waves.
-- Developed an LLM-powered agentic chatbot integrating warehouse slotting, wave planning, and demand forecasting.
-- Built interactive warehouse visualisation and route-planning interfaces.
-
-### Bot Studio — AI Chatbot Builder
-A full-stack platform for creating, customising, and sharing document-grounded AI chatbots using Retrieval-Augmented Generation (RAG).
-
-### Pocket — Personal Finance Tracker
-A cross-platform mobile application for tracking income, expenses, and spending trends with multi-currency support.
-
 ## 🎯 Focus Areas
 
 - Full-Stack Software Development
